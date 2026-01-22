@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --primary: #EF4444;
+    /* Red */
+    --secondary: #F97316;
+    /* Orange */
+    --accent: #B91C1C;
+    --background: #FFF7ED;
+    /* Very light orange tint */
+    --text: #1E293B;
+    --text-muted: #64748B;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Base transitions */
+button,
+a,
+input,
+select {
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.browser-css {
+    /* Mimic basic browser styles for parsed HTML */
+    line-height: 1.6;
+}
+
+.browser-css h1 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.browser-css h2 {
+    font-size: 1.875rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}
+
+.browser-css p {
+    margin-bottom: 1rem;
+}
+
+.browser-css ul {
+    list-style-type: disc;
+    margin-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Custom Red-Orange Gradient Utility */
+.bg-brand-gradient {
+    background: linear-gradient(135deg, #EF4444 0%, #F97316 100%);
+}
+
+.text-brand-gradient {
+    background: linear-gradient(135deg, #EF4444 0%, #F97316 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
